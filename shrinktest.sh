@@ -4,3 +4,4 @@ rm almond.min.js.gz
 gzip almond.min.js
 ls -la almond.min.js.gz
 
+ls
